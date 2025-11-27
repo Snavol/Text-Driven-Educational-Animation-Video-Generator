@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Text-Driven Animation Generator</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Text-Driven Educational Animation</h1>
+
+    <div class="controls">
+      <label for="script">Enter script / lesson text:</label>
+      <textarea id="script" placeholder="Paste your lesson text here. Each sentence becomes a scene.">A quick intro to photosynthesis. Plants convert sunlight into chemical energy. Chlorophyll captures light. Oxygen is released as a byproduct.</textarea>
+
+      <div class="buttons">
+        <button id="generate">Generate Storyboard</button>
+        <button id="preview">Preview (Play with TTS)</button>
+        <button id="record">Record Video (WebM)</button>
+        <button id="download" disabled>Download Last Recording</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <div class="left">
+        <h3>Storyboard Scenes</h3>
+        <div id="scenes"></div>
+      </div>
+
+      <div class="right">
+        <h3>Canvas Preview</h3>
+        <canvas id="stage" width="1280" height="720"></canvas>
+      </div>
+    </div>
+
+    <footer>
+      <small>Built with HTML5 Canvas, Web Speech API, and MediaRecorder — no Python required.</small>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

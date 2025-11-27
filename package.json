@@ -1,0 +1,16 @@
+{
+  "name": "text-driven-animation-generator",
+  "version": "1.0.0",
+  "description": "Text-driven educational animation video generator (Node + Browser implementation, no Python)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^24.15.0",
+    "google-tts-api": "^2.0.1"
+  }
+}
